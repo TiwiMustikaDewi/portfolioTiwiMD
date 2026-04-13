@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact & Collaborate | Tiwi Mustika</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+</head>
+
+<body>
+    <div id="particles-js"></div>
+
+    <nav class="nav-glass">
+        <a href="index.html" class="logo">tiwimd's blog</a>
+        <div class="nav-links">
+            <a href="index.html">Home</a>
+            <a href="about.html">About</a>
+            <a href="experience.html">Experience</a>
+            <a href="projects.html">Projects</a>
+            <a href="tech.html">Tech</a>
+            <a href="contact.html" class="active">Contact</a>
+        </div>
+    </nav>
+
+    <section id="contact">
+        <div class="contact-container">
+            <div class="contact-header">
+                <h2 class="main-title-large">Let's <span class="gradient-name">Collaborate</span></h2>
+                <p>Punya ide menarik atau butuh bantuan dalam pengembangan software & design? Yuk, kolaborasi!</p>
+            </div>
+
+            <form class="contact-form" id="collaborationForm" action="https://api.web3forms.com/submit" method="POST"
+                novalidate>
+
+                <input type="hidden" name="access_key" value="a821c40b-23d1-48b6-b49e-8b1fab9e1a8e">
+
+                <div class="form-group">
+                    <label>Nama Lengkap</label>
+                    <input type="text" name="name" id="userName" placeholder="Siapa nama kamu?">
+                    <small class="error-msg" id="nameError">Nama wajib diisi ya!</small>
+                </div>
+
+                <div class="form-group">
+                    <label>Alamat Email</label>
+                    <input type="email" name="email" id="userEmail" placeholder="contoh@gmail.com">
+                    <small class="error-msg" id="emailError">Email wajib diisi ya!</small>
+                </div>
+
+                <div class="form-group full-width">
+                    <label>Jenis Kolaborasi</label>
+                    <select name="category" id="projectCategory">
+                        <option value="" disabled selected>Pilih kategori project...</option>
+                        <option value="web">Web Development</option>
+                        <option value="mobile">Mobile App (Jetpack Compose)</option>
+                        <option value="design">UI/UX Design (Figma/Canva)</option>
+                        <option value="other">Lainnya</option>
+                    </select>
+                    <small id="categoryError" class="error-msg"></small>
+                </div>
+
+                <div class="form-group full-width">
+                    <label>Pesan / Detail Project</label>
+                    <textarea name="message" rows="5" id="userMessage"
+                        placeholder="Ceritakan sedikit tentang ide kolaborasimu..."></textarea>
+                    <small class="error-msg" id="messageError">Pesan wajib diisi ya!</small>
+                </div>
+
+                <input type="checkbox" name="botcheck" class="hidden" style="display: none;">
+
+                <button type="submit" class="submit-btn" id="submitBtn">
+                    <p>Kirim Pesan</p>
+                </button>
+
+            </form>
+
+        </div>
+    </section>
+    <footer class="footer-deep-business">
+        <div class="footer-container">
+
+            <div class="footer-main-grid">
+
+                <div class="footer-col-brand">
+                    <a href="index.html" class="footer-logo">tiwimd's blog</a>
+                    <p class="footer-tagline">Computer Science Student & Tech Enthusiast based in Lampung, Indonesia.
+                    </p>
+                    <div class="footer-status-pill">
+                        <span class="status-dot"></span>
+                        <span>Available for Collaboration</span>
+                    </div>
+                </div>
+
+                <div class="footer-col-links">
+                    <h4 class="footer-heading">Explore</h4>
+                    <ul>
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="about.html">About Me</a></li>
+                        <li><a href="experience.html">Experience</a></li>
+                        <li><a href="projects.html">Projects</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-col-links">
+                    <h4 class="footer-heading">Tech Stack</h4>
+                    <ul>
+                        <li><a href="tech.html#frontend">Frontend</a></li>
+                        <li><a href="tech.html#backend">Backend</a></li>
+                        <li><a href="tech.html#tools">Tools</a></li>
+                        <li><a href="https://github.com/TiwiMustikaDewi" target="_blank">GitHub Profile</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-col-contact">
+                    <h4 class="footer-heading">Let's Connect</h4>
+                    <p class="footer-contact-text">Have a question or a project idea? Feel free to reach out.</p>
+
+                    <a href="contact.html" class="footer-cta-btn">
+                        <i class="fa-solid fa-envelope"></i> Send Message
+                    </a>
+
+                    <div class="footer-social-icons">
+                        <a href="https://linkedin.com/in/tiwimustikadewi" target="_blank" title="LinkedIn"><i
+                                class="fa-brands fa-linkedin-in"></i></a>
+                        <a href="https://github.com/TiwiMustikaDewi" target="_blank" title="GitHub"><i
+                                class="fa-brands fa-github"></i></a>
+                        <a href="https://instagram.com/tiwimd" target="_blank" title="Instagram"><i
+                                class="fa-brands fa-instagram"></i></a>
+                    </div>
+                </div>
+
+            </div>
+
+            <div class="footer-bottom-bar">
+                <p class="copyright-text">&copy; 2026 Tiwi Mustika Dewi. All rights reserved.</p>
+                <p class="footer-location">Bandar Lampung, Indonesia</p>
+            </div>
+
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/particles.js@2.0.0/particles.min.js"></script>
+    <script src="js/app.js"></script>
+
+    <div id="customModal" class="modal-overlay">
+        <div class="modal-content">
+            <h3 class="modal-title">Konfirmasi Data</h3>
+            <p class="modal-subtitle">Pastikan informasi di bawah ini sudah benar sebelum mengirim pesan.</p>
+
+            <div id="previewData" class="preview-box">
+            </div>
+
+            <div class="modal-footer">
+                <button type="button" id="cancelBtn" class="modal-btn btn-cancel">Kembali</button>
+                <button type="button" id="confirmBtn" class="modal-btn btn-confirm">Kirim Sekarang</button>
+            </div>
+        </div>
+    </div>
+
+
+    </div>
+
+</body>
+
+</html>

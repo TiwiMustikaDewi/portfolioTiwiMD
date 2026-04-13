@@ -1,48 +1,188 @@
 <!DOCTYPE html>
 <html lang="id">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Works | Tiwi</title>
+    <title>Projects | Tiwi Mustika</title>
     <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
 </head>
+
 <body>
+    <div id="particles-js"></div>
+
     <nav class="nav-glass">
-        <a href="index.html" style="font-weight: 800; color:#4f46e5; text-decoration:none;">TW.</a>
+        <a href="index.html" class="logo">tiwimd's blog</a>
         <div class="nav-links">
             <a href="index.html">Home</a>
-            <a href="projects.html">Works</a>
+            <a href="about.html">About</a>
+            <a href="experience.html">Experience</a>
+            <a href="projects.html" class="active">Projects</a>
+            <a href="tech.html">Tech</a>
+            <a href="contact.html" class="contact-link">Contact</a>
         </div>
     </nav>
 
-    <main style="padding-top: 120px;">
-        <h2 style="text-align: center; font-size: 2.5rem; margin-bottom: 2rem;">Selected Works</h2>
-        
-        <div class="bento-grid">
-            <div class="bento-item">
-                <img src="https://images.unsplash.com/photo-1557821552-17105176677c?w=500" class="bento-img">
-                <div class="bento-text">
-                    <h3 style="font-size: 1rem;">E-Commerce App</h3>
-                    <p style="font-size: 0.8rem; opacity: 0.7;">React & Firebase Implementation</p>
+    <section id="projects">
+        <h2 class="section-title">Featured <span class="gradient-name">Projects</span></h2>
+        <div class="slider-container">
+            <div class="projects-wrapper">
+                <div class="project-card">
+                    <div class="card-img">
+                        <img src="assets/cleany.jpg" alt="Cleany App">
+                    </div>
+                    <div class="card-content">
+                        <span class="badge-tech">Java OOP</span>
+                        <h3>Cleany</h3>
+                        <p>Aplikasi Laundry berbasis Java dengan pengimplementasian Object-Oriented Programming yang
+                            sistematis.</p>
+                        <a href="laundry-detail.html" target="_blank" class="view-link">View Project</a>
+                    </div>
                 </div>
-            </div>
 
-            <div class="bento-item">
-                <img src="https://images.unsplash.com/photo-1518770660439-4636190af475?w=500" class="bento-img">
-                <div class="bento-text">
-                    <h3 style="font-size: 1rem;">AI Prediction</h3>
-                    <p style="font-size: 0.8rem; opacity: 0.7;">Python & Scikit-Learn</p>
+                <div class="project-card">
+                    <div class="card-img">
+                        <img src="assets/sisma.jpg" alt="SISMA App">
+                    </div>
+                    <div class="card-content">
+                        <span class="badge-tech">Figma Prototype</span>
+                        <h3>SISMA</h3>
+                        <p>Pengembangan desain Sistem Administrasi SMA yang komprehensif menggunakan prototype Figma.
+                        </p>
+                        <a href="https://www.figma.com/design/YMtnjfkjZkDJHYoattfJ6k/SI-SMA?node-id=0-1&t=btWZD7dmedsNx8Xe-1"
+                            target="_blank" class="view-link">View Design</a>
+                    </div>
                 </div>
-            </div>
 
-            <div class="bento-item">
-                <img src="https://images.unsplash.com/photo-1551288049-bb848a55a110?w=800" class="bento-img">
-                <div class="bento-text">
-                    <h3 style="font-size: 1rem;">IoT Dashboard Real-time</h3>
-                    <p style="font-size: 0.8rem; opacity: 0.7;">Monitoring sensor dengan visualisasi data interaktif.</p>
+                <div class="project-card">
+                    <div class="card-img">
+                        <img src="assets/expense.jpg" alt="Expense Tracker">
+                    </div>
+                    <div class="card-content">
+                        <span class="badge-tech">Jetpack Compose</span>
+                        <h3>Expense Tracker</h3>
+                        <p>Aplikasi pencatatan keuangan modern yang dibangun menggunakan Jetpack Compose dan Kotlin.</p>
+                        <a href="https://github.com/TiwiMustikaDewi/PrakTAM_2417051034.git" target="_blank"
+                            class="view-link">View Code</a>
+                    </div>
+                </div>
+
+                <div class="project-card">
+                    <div class="card-img">
+                        <img src="assets/dojodash.jpg" alt="DojoDash">
+                    </div>
+                    <div class="card-content">
+                        <span class="badge-tech">Python</span>
+                        <h3>DojoDash</h3>
+                        <p>Aplikasi pencatatan skor pertandingan karate yang efisien menggunakan bahasa pemrograman
+                            Python.</p>
+                        <a href="https://github.com/TiwiMustikaDewi/ATSProjectSDA.git" target="_blank"
+                            class="view-link">View Code</a>
+                    </div>
+                </div>
+
+                <div class="project-card">
+                    <div class="card-img">
+                        <img src="assets/g2olampung.jpg" alt="G2OLampung">
+                    </div>
+                    <div class="card-content">
+                        <span class="badge-tech">Web Development</span>
+                        <h3>G2OLampung</h3>
+                        <p>Platform pembelajaran edukatif berbasis web untuk mengenal ekosistem lamun di wilayah
+                            Lampung.</p>
+                        <a href="https://tiwimustikadewi.github.io/BelajarLamun/" target="_blank"
+                            class="view-link">Explore Web</a>
+                    </div>
+                </div>
+
+                <div class="project-card">
+                    <div class="card-img">
+                        <img src="assets/ffbooyah.jpg" alt="FFBooyah Game">
+                    </div>
+                    <div class="card-content">
+                        <span class="badge-tech">C++ Game</span>
+                        <h3>FFBooyah</h3>
+                        <p>Game ular sederhana yang dikembangkan menggunakan logika pemrograman C++.</p>
+                        <a href="https://github.com/SuryaGymnastyar/FF-Booyah-.git" target="_blank"
+                            class="view-link">View Code</a>
+                    </div>
                 </div>
             </div>
         </div>
-    </main>
+    </section>
+    <div class="next-page-center-container">
+        <a href="tech.html" class="btn-get-in-touch-style">
+            Explore My Tools
+        </a>
+    </div>
+
+    <footer class="footer-deep-business">
+        <div class="footer-container">
+
+            <div class="footer-main-grid">
+
+                <div class="footer-col-brand">
+                    <a href="index.html" class="footer-logo">tiwimd's blog</a>
+                    <p class="footer-tagline">Computer Science Student & Tech Enthusiast based in Lampung, Indonesia.
+                    </p>
+                    <div class="footer-status-pill">
+                        <span class="status-dot"></span>
+                        <span>Available for Collaboration</span>
+                    </div>
+                </div>
+
+                <div class="footer-col-links">
+                    <h4 class="footer-heading">Explore</h4>
+                    <ul>
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="about.html">About Me</a></li>
+                        <li><a href="experience.html">Experience</a></li>
+                        <li><a href="projects.html">Projects</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-col-links">
+                    <h4 class="footer-heading">Tech Stack</h4>
+                    <ul>
+                        <li><a href="tech.html#frontend">Frontend</a></li>
+                        <li><a href="tech.html#backend">Backend</a></li>
+                        <li><a href="tech.html#tools">Tools</a></li>
+                        <li><a href="https://github.com/TiwiMustikaDewi" target="_blank">GitHub Profile</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-col-contact">
+                    <h4 class="footer-heading">Let's Connect</h4>
+                    <p class="footer-contact-text">Have a question or a project idea? Feel free to reach out.</p>
+
+                    <a href="contact.html" class="footer-cta-btn">
+                        <i class="fa-solid fa-envelope"></i> Send Message
+                    </a>
+
+                    <div class="footer-social-icons">
+                        <a href="https://linkedin.com/in/tiwimustikadewi" target="_blank" title="LinkedIn"><i
+                                class="fa-brands fa-linkedin-in"></i></a>
+                        <a href="https://github.com/TiwiMustikaDewi" target="_blank" title="GitHub"><i
+                                class="fa-brands fa-github"></i></a>
+                        <a href="https://instagram.com/tiwimd" target="_blank" title="Instagram"><i
+                                class="fa-brands fa-instagram"></i></a>
+                    </div>
+                </div>
+
+            </div>
+
+            <div class="footer-bottom-bar">
+                <p class="copyright-text">&copy; 2026 Tiwi Mustika Dewi. All rights reserved.</p>
+                <p class="footer-location">Bandar Lampung, Indonesia</p>
+            </div>
+
+        </div>
+    </footer>
+
+
+    <script src="https://cdn.jsdelivr.net/npm/particles.js@2.0.0/particles.min.js"></script>
+    <script src="js/app.js"></script>
 </body>
+
 </html>
